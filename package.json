@@ -1,0 +1,42 @@
+{
+  "name": "custom-app-base",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-local.js",
+    "dev:embedded": "ASSEMBLY_ENV=local node scripts/dev.js",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@assembly-js/app-bridge": "^1.1.0",
+    "@assembly-js/design-system": "^3.0.1",
+    "@assembly-js/node-sdk": "^3.19.1",
+    "next": "^16.1.0",
+    "open": "^10.1.0",
+    "prettier-plugin-tailwindcss": "^0.5.12",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-linkify": "^1.0.0-alpha",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@ngrok/ngrok": "^1.4.1",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/react-linkify": "^1",
+    "autoprefixer": "^10.4.0",
+    "dotenv": "^16.4.5",
+    "eslint": "^9",
+    "eslint-config-next": "^16.1.0",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "packageManager": "yarn@4.1.0"
+}
